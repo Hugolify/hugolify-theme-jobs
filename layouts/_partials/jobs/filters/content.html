@@ -15,6 +15,10 @@
   {{- if templates.Exists ( printf "_partials/%s" $jobs_expertises ) }}
     {{ partial $jobs_expertises . }}
   {{ end -}}
+  {{- $jobs_statutes := "jobs/filters/jobs_statutes.html" -}}
+  {{- if templates.Exists ( printf "_partials/%s" $jobs_statutes ) }}
+    {{ partial $jobs_statutes . }}
+  {{ end -}}
   {{- $jobs_tags := "jobs/filters/jobs_tags.html" -}}
   {{- if templates.Exists ( printf "_partials/%s" $jobs_tags ) }}
     {{ partial $jobs_tags . }}

@@ -2,7 +2,8 @@
 {{- $hasCategories := partial "func/HasTaxonomyAvailable.html" (dict "section" "jobs" "taxonomy" "jobs_categories") -}}
 {{- $hasExpertises := partial "func/HasTaxonomyAvailable.html" (dict "section" "jobs" "taxonomy" "jobs_expertises") -}}
 {{- $hasPlaces := partial "func/HasTaxonomyAvailable.html" (dict "section" "jobs" "taxonomy" "jobs_places") -}}
+{{- $hasStatutes := partial "func/HasTaxonomyAvailable.html" (dict "section" "jobs" "taxonomy" "jobs_statutes") -}}
 {{- $hasTags := partial "func/HasTaxonomyAvailable.html" (dict "section" "jobs" "taxonomy" "jobs_tags") -}}
-{{- if or $hasCategories $hasCompanies $hasExpertises $hasPlaces $hasTags }}
+{{- if or $hasCategories $hasCompanies $hasExpertises $hasPlaces $hasStatutes $hasTags }}
   {{ partial "commons/filters.html" (dict "context" . "section" "jobs") }}
 {{- end }}
